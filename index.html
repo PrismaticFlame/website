@@ -62,7 +62,7 @@
                     <span class="hero-chip" style="background-color: #BBD8A3">Quantum Error Correction</span>
                 </div>
                 <p class="hero-blurb"><strong>Machine Learning</strong> and <strong>Quantum Computing</strong> Software Engineer.</p>
-                <p class="hero-status">MEng Computer Science &nbsp;·&nbsp; VA, USA &nbsp;·&nbsp; Open to Work</p>
+                <p class="hero-status">M.Eng Computer Science &nbsp;·&nbsp; VA, USA &nbsp;·&nbsp; Open to Work</p>
                 <div class="hero-links">
                     <a href="https://github.com/PrismaticFlame" class="hero-icon-link" target="_blank" title="GitHub">
                         <i class="devicon-github-original"></i>
@@ -97,10 +97,12 @@
                 <div class="about-layout">
 
                     <div class="about-left">
-                        <div class="media-placeholder">Photo</div>
-                        <p>I am a Computer Scientist with both an Undergraduate and Graduate degree in Computer Science that is a massive enjoyer of making software that helps people.
-                            I know that isn't a unique stance, and I think that is good! I want to contribute to Open Source, create projects that have a positive effect on people,
-                            how business is conducted (hopefully more ethically), and contribute to how society functions.
+                        <div class="media" align="center">
+                            <img src="image/smiling.jpg" alt="Me Smiling" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width: 70%; height: auto;">
+                        </div>
+                        <p>I am a Computer Scientist with an Undergraduate and Graduate degree in Computer Science, and I am a massive enjoyer of making software that helps people.
+                            I know that isn't a unique stance, and I think that is good! I want to contribute to open source projects, create software that has a positive effect on people,
+                            improve how business is conducted (hopefully more ethically), and contribute to making society better.
                         </p>
                     </div>
 
@@ -215,7 +217,19 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|HTML:language|CSS:language|React:framework|MongoDB:tool">
+                            <div class="project-tile" data-description="As a lifelong gamer, it is sometimes quite hard to break out of the niche that you have formed for yourself. <br><br> 
+                            For action-shooter genre lovers, it would generally be difficult to find a game that is about farming. For city-builder gamers, it would be hard to find a 
+                            competitive racing game. It is hard to know what you're looking for!<br><br> SteamRec is a Game Recommender that finds games for users on the game marketplace Steam 
+                            based on a users query. Simply type in the qualities of the game you're looking for, and it all recommend games that fit the description and link you directly to the Steam Store page!<br><br> 
+                            This project recently migrated to AWS services (S3, AWS, CloudFront) and is <a href='https://d3r2mfh8ni55gf.cloudfront.net/' target='_blank' rel='noopener noreferrer'>available online, right now!</a><br><br>
+                            The project is split into three distinct parts: The LLM, the database + backend, and the frontend. <br><br> First, the user enters their query and sends it off to the LLM. Currently, the project uses the Groq API with 
+                            the openai/gpt-oss-20b model. The model receives a structured input that includes the users query, and is then forced to respond with JSON answers of names and tags that games might have.<br> 
+                            Secondly, that response gets turned over to the backend and converted into a SQL query that is checked against the MongoDB Atlas cluster database on the backend to ensure the LLM did not 
+                            hallucinate at response. If the response is there and is returned, then the game has been found!<br> Thirdly, once the game is returned from the SQL query, its information is passed to the 
+                            frontend and formatted as a card that users can click on and be taken directly to the Steam Store page of that game!" 
+                            
+                            data-tags="Python:language|HTML:language|CSS:language|React:framework|MongoDB:tool"
+                            data-github="https://github.com/PrismaticFlame/steamrec">
                                 <div class="tile-banner" style="--bg-image: url('image/steamrec.svg'); --bg-size: auto 45%;"></div>
                                 <div class="tile-content">
                                     <h3>SteamRec: Recommending Steam Games Based On User Queries with Natural Language</h3>
@@ -237,7 +251,8 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|PyTorch:framework">
+
+                            <!-- <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|PyTorch:framework">
                                 <div class="tile-banner tile-banner--centered">
                                     <i class="devicon-pytorch-original colored"></i>
                                 </div>
@@ -248,9 +263,11 @@
                                         <i class="devicon-pytorch-plain colored"></i>
                                     </div>
                                 </div>
-                            </div>
+                            </div> -->
 
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Rust:language|CSS:language|HTML:language|JavaScript:language">
+                            <div class="project-tile" data-description="Placeholder description" 
+                            data-tags="Rust:language|CSS:language|HTML:language|JavaScript:language"
+                            data-github="https://github.com/PrismaticFlame/storygraph-desktopapp">
                                 <div class="tile-banner" style="--bg-image: url('image/Logo_for_The_StoryGraph_dark.png'); --bg-size: auto 65%;"></div>
                                 <div class="tile-content">
                                     <h3>The StoryGraph Desktop App</h3>
@@ -262,7 +279,7 @@
                                 </div>
                             </div>
 
-                            <div class="project-tile" data-description="Placeholder description" data-tags="HTML:language|CSS:language|JavaScript:language|React:framework|FullCalendar:library|CodeMirror:library|Vite:tool">
+                            <!-- <div class="project-tile" data-description="Placeholder description" data-tags="HTML:language|CSS:language|JavaScript:language|React:framework|FullCalendar:library|CodeMirror:library|Vite:tool">
                                 <div class="tile-banner" style="--bg-image: url('image/ohm.svg'); --bg-size: auto 65%;"></div>
                                 <div class="tile-content">
                                     <h3>Local-first Productivity App (Ohm)</h3>
@@ -270,6 +287,20 @@
                                         <i class="devicon-javascript-plain colored"></i>
                                         <i class="devicon-react-plain colored"></i>
                                         <i class="devicon-vite-plain colored"></i>
+                                    </div>
+                                </div>
+                            </div> -->
+
+                            <div class="project-tile" data-description="Digital remote for Samsung Smart TV's!" 
+                            data-tags="Rust:language|CSS:language|TypeScript:language|HTML:language"
+                            data-github="https://prismaticflame.github.io/Samsung-Remote/">
+                                <div class="tile-banner" style="--bg-image: url(''); --bg-size: auto 50%;"></div>
+                                <div class="tile-content">
+                                    <h3>Samsung Digital Remote</h3>
+                                    <div class="tile-icons">
+                                        <i class="devicon-rust-plain colored"></i>
+                                        <i class="devicon-html5-plain colored"></i>
+                                        <i class="devicon-typescript-plain colored"></i>
                                     </div>
                                 </div>
                             </div>
