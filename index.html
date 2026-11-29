@@ -2,345 +2,315 @@
 <html lang="en">
     <head>
         <meta charset="utf-8"  />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Christopher Williams</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css" />
+        <script src="script.js" defer></script>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
         <meta
             name="description"
-            content="Personal blog for Christopher Williams."
+            content="Developer Portfolio"
         />
     </head>
     <body>
-        <nav class="site-nav">
-            <a href="#" class="site-nav__name">Christopher Williams</a>
-            <div class="site-nav__links">
-                <a href="#">Home</a>
-                <a href="#about">About Me</a>
-                <a href="#projects">Projects</a>
-                <a href="blog.html">Blog</a>
-            </div>
-        </nav>
+        
+        <!-- HERO PORTFOLIO PORTION -->
 
-        <header>
-            <div class="project-tile hero-project-tile"
-                data-description="In collaboration with Northrop Grumman, Virginia Tech.<br><br> 
-                After the landmark Quantum Error Correction (QEC) paper &quot;Learning high-accuracy error decoding for quantum processors &quot;, Google Deepmind and Google Quantum AI 
-                introduced AlphaQubit, a Recurrent-based Transformer Neural Network designed to perform quantum error correction on the surface code. Their new model combined a fascinating architecture 
-                of neural networks and Transformers to create a model that could track relationships over space and time between stabilizers and correct those errors.<br><br>
-                This project, proposed by Northrop Grumman through Virginia Tech, was a year long project aiming to recreate the results from the AlphaQubit paper and potentially push it further, 
-                extending capability of the model to other quantum codes such as the surface code.<br><br>
-                Over the course of our project, we were able to achieve results better than the baseline QEC method, Minimum Weight Perfect Matching (MWPM), on a distance 3 surface code. Unforunately, we 
-                were unable to extend the models capabilities to larger surface codes nor other quantum codes, but this project taught myself and my team an immense amount about Quantum Computing, Quantum 
-                Error Correction, Neural Networks and Transformers, the intricacies of PyTorch and DDP, and many other concepts, fields, and tools. <br><br>
-                This project has motivated me beyond Machine Learning, Artificial Intelligence, and Computer Science, but instead to combine those interests as well as my love for physics 
-                to pursue Quantum Computing and bring about the next frontier of technology."
-                data-tags="Python:language|PyTorch(DDP):framework|Stim:library|NumPy:library|Pandas:library|matplotlib:library|TQDM:library|Docker:tool|HDF5:tool"
-                data-github="https://github.com/PrismaticFlame/qec_decoder_transformer">
-                <div class="tile-banner" style="--bg-image: url('image/alphaqubit_qubit-_1920_x_1080.width-1300.png')"></div>
-                <div class="tile-content">
-                    <h3>Quantum Error Correction Decoder</h3>
-                    <div class="tile-icons">
-                        <i class="devicon-python-plain colored"></i>
-                        <i class="devicon-pytorch-plain colored"></i>
-                        <i class="devicon-docker-plain colored"></i>
-                    </div>
-                </div>
-            </div>
+        <section class="hero" id="top">
+            
 
-            <div class="hero-center">
-                <h1>Christopher Williams</h1>
-                <p class="hero-tagline">Machine Learning Researcher &amp; Software Engineer</p>
-                <div class="hero-chips">
-                    <span class="hero-chip" style="background-color: #a8b4cc">Machine Learning</span>
-                    <span class="hero-chip" style="background-color: #8da3d0">AI</span>
-                    <span class="hero-chip" style="background-color: #9fb89f">NLP &amp; LLMs</span>
-                    <span class="hero-chip" style="background-color: #BBD8A3">Quantum Error Correction</span>
-                </div>
-                <p class="hero-blurb"><strong>Machine Learning</strong> and <strong>Quantum Computing</strong> Software Engineer.</p>
-                <p class="hero-status">M.Eng Computer Science &nbsp;·&nbsp; VA, USA &nbsp;·&nbsp; Open to Work</p>
-                <div class="hero-links">
-                    <a href="https://github.com/PrismaticFlame" class="hero-icon-link" target="_blank" title="GitHub">
-                        <i class="devicon-github-original"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/cdrakewilliams/" class="hero-icon-link" target="_blank" title="LinkedIn">
-                        <i class="devicon-linkedin-plain"></i>
-                    </a>
-                    <a href="assets/CDW_SWE_General.pdf" class="hero-icon-link" download title="Resume">
-                        <i class="fa-solid fa-file-lines"></i>
-                    </a>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cdrakewilliams@gmail.com" class="hero-icon-link" target="_blank" rel="noopener" title="Gmail">
-                        <svg xmlns="http://w3.org" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+            <div class="hero__grid">
+                <figure class="hero__photo">
+                    <img src="image/smiling_2.jpg" alt="...">
+                    <figcaption class="glass">
+                        <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Haymarket, VA · Northern Virginia</span>
+                        <span class="glass__tags">AI/ML · Backend · Quantum Error Correction</span>    
+                    </figcaption>
+                </figure>
 
-            <div class="project-tile hero-project-tile"
-                data-description="Predicting Gentrification of the DMV at the tract level."
-                data-tags="Python:language|Go:language|Svelte:framework|scikit-learn:framework|Pandas:library|NumPy:library|matplotlib:library|NetworkX:library">
-                <div class="tile-banner" style="--bg-image: url('image/enhanced_map_2030.png'); --bg-size: auto 160%; --bg-position: center 40%"></div>
-                <div class="tile-content">
-                    <h3>Gentrification Prediction in the DMV using Open Source Data and Machine Learning</h3>
-                    <div class="tile-icons">
-                        <i class="devicon-python-plain colored"></i>
-                        <i class="devicon-go-plain colored"></i>
-                        <i class="devicon-svelte-plain colored"></i>
-                    </div>
-                </div>
-            </div>
-
-        </header>
-
-        <main>
-            <section id="about">
-                <div class="about-layout">
-
-                    <div class="about-left">
-                        <div class="media" align="center">
-                            <img src="image/smiling.jpg" alt="Me Smiling" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width: 70%; height: auto;">
-                        </div>
-                        <p>I am a Computer Scientist with an Undergraduate and Graduate degree in Computer Science, and I am a massive enjoyer of making software that helps people.
-                            I know that isn't a unique stance, and I think that is good! I want to contribute to open source projects, create software that has a positive effect on people,
-                            improve how business is conducted (hopefully more ethically), and contribute to making society better.
-                        </p>
-                    </div>
-
-                    <div class="about-right">
-                        <div class="edu-list">
-                            <div class="edu-entry">
-                                <div class="edu-logo-wrap">
-                                    <img src="image/cnu-athletics-logo.png" alt="Christopher Newport University" class="edu-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                                </div>
-                                <div class="edu-info">
-                                    <span class="edu-degree">B.S. Computer Science</span>
-                                    <span class="edu-school">Christopher Newport University</span>
-                                </div>
-                                <span class="edu-year">2025</span>
-                            </div>
-                            <div class="edu-entry">
-                                <div class="edu-logo-wrap">
-                                    <img src="image/Virginia_Tech_logo.svg.png" alt="Virginia Tech" class="edu-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                                </div>
-                                <div class="edu-info">
-                                    <span class="edu-degree">MEng Computer Science</span>
-                                    <span class="edu-school">Virginia Tech</span>
-                                </div>
-                                <span class="edu-year">2026</span>
+                <div class="hero__text">
+                    <h1 class="hero__name">Christopher Williams</h1>
+                    <p class="hero__intro">
+                        ML &amp; software engineer. I build machine-learning systems, from 
+                        research models trained on GPU clusters to LLM apps running in the cloud.
+                    </p>
+                    <div class="actions">
+                        <div class="contact">
+                            <button id="contact-btn" class="contact__btn" type="button"
+                                    aria-expanded="false" aria-controls="email-panel">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <span class="contact__labels">
+                                    <span class="contact__label contact__label--closed">Contact me</span>
+                                    <span class="contact__label contact__label--open">Hide email</span>
+                                </span>
+                            </button>
+                            <div id="email-panel" class="contact__panel">
+                                <span class="contact__email">cdrakewilliams@gmail.com</span>
+                                <button id="copy-btn" type="button">Copy</button>
+                                <a href="mailto:cdrakewilliams@gmail.com">Open mail</a>
                             </div>
                         </div>
+                        <div class="socials">
+                            <a class="social" href="https://github.com/PrismaticFlame"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+                            <a class="social" href="https://www.linkedin.com/in/cdrakewilliams/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+                            <a class="social" href="assets/CDW_SWE_General.pdf"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>Résumé</a>
+                        </div>
+                    </div>
+                    <div class="facts">
+                        <div>
+                            <h2 class="facts__label">Experience</h2>
+                            <p class="fact"><strong>QEC Researcher</strong><span>Virginia Tech × Northrop Grumman</span></p>
+                            <p class="fact"><strong>Student Researcher</strong><span>Christopher Newport University</span></p>
+                        </div>
+                        <div>
+                            <h2 class="facts__label">Education</h2>
+                            <p class="fact"><strong>M.Eng, Computer Science</strong><span>Virginia Tech, 2026</span></p>
+                            <p class="fact"><strong>B.S., Computer Science</strong><span>Christopher Newport University, 2025</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                        <div class="about-experience">
-                            <h3>Student Researcher — Summer Scholars, 2023</h3>
-                            <p>In the summer between my sophomore and junior year at CNU,
-                                I partnered with a professor to research improvements to path-finding algorithms for
-                                last-mile food delivery robots on college campuses, using pedestrian behavior data.
-                                The project was featured in a published YouTube interview.
-                            </p>
-                            <iframe
-                                class="yt-embed"
-                                src="https://www.youtube.com/embed/Ed5mFfJhe4U"
-                                title="Autonomous Delivery Gets a Helping Hand"
-                                allowfullscreen>
-                            </iframe>
+        <!-- PROJECT FILE EXPLORER -->
+
+        <section class="projects" id="projects">
+            <div class="projects__inner">
+                <div class="projects__head">
+                    <p class="eyebrow">Projects</p>
+                    <h2 class="projects__title">Things I've built</h2>
+                    <!-- <p class="projects__sub">Open a folder to browse. Live demos are at the top.</p> -->
+                </div>
+                <div class="explorer">
+                    <div class="explorer__bar">
+                        <div class="explorer__path">
+                            <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                            <span class="explorer__title">~ /</span> projects <span class="folder__count">10 items </span>
+                        </div>
+                        <div class="explorer__tools">
+                            <!-- <button id="toggle-all" class="tool-btn" type="button">Expand all</button> -->
+                            <button id="expand-all" class="tool-btn tool-btn--icon" type="button"
+                                    aria-label="Expand all folders" title="Expand all">
+                                <i class="fa-regular fa-folder-open" aria-hidden="true"></i>   
+                            </button>
+                            <button id="collapse-all" class="tool-btn tool-btn--icon" type="button"
+                                    aria-label="Collapse all folders" title="Collapse all">
+                            <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                            </button>
                         </div>
                     </div>
 
-                </div>
-            </section>
-
-
-            <section id="projects">
-                <h2 class="projects">Projects</h2>
-                <div class="carousel-container">
-                    <button class="carousel-btn" id="carousel-prev">&#8249;</button>
-                    <div class="carousel-track-wrapper">
-                        <div class="carousel-track">
-                            <div class="project-tile" id="qec-tile" 
-                            data-description="In collaboration with Northrop Grumman, Virginia Tech.<br><br> 
-                            After the landmark Quantum Error Correction (QEC) paper &quot;Learning high-accuracy error decoding for quantum processors &quot;, Google Deepmind and Google Quantum AI 
-                            introduced AlphaQubit, a Recurrent-based Transformer Neural Network designed to perform quantum error correction on the surface code. Their new model combined a fascinating architecture 
-                            of neural networks and Transformers to create a model that could track relationships over space and time between stabilizers and correct those errors.<br><br>
-                            This project, proposed by Northrop Grumman through Virginia Tech, was a year long project aiming to recreate the results from the AlphaQubit paper and potentially push it further, 
-                            extending capability of the model to other quantum codes such as the surface code.<br><br>
-                            Over the course of our project, we were able to achieve results better than the baseline QEC method, Minimum Weight Perfect Matching (MWPM), on a distance 3 surface code. Unforunately, we 
-                            were unable to extend the models capabilities to larger surface codes nor other quantum codes, but this project taught myself and my team an immense amount about Quantum Computing, Quantum 
-                            Error Correction, Neural Networks and Transformers, the intricacies of PyTorch and DDP, and many other concepts, fields, and tools. <br><br>
-                            This project has motivated me beyond Machine Learning, Artificial Intelligence, and Computer Science, but instead to combine those interests as well as my love for physics 
-                            to pursue Quantum Computing and bring about the next frontier of technology." 
-                            data-tags="Python:language|PyTorch(DDP):framework|Stim:library|NumPy:library|Pandas:library|matplotlib:library|TQDM:library|Docker:tool|HDF5:tool"
-                            data-github="https://github.com/PrismaticFlame/qec_decoder_transformer">
-                                <div class="tile-banner" style="--bg-image: url('image/alphaqubit_qubit-_1920_x_1080.width-1300.png')"></div>
-                                <div class="tile-content">
-                                    <div class="superposition-wrapper">
-                                        <div class="superposition-gradient"></div>
-                                        <p class="superposition-cycling-title">Surface Code Stabilizer</p>
-                                        <h3 class="superposition-real-title">Quantum Error Correction Decoder: Recurrent-based Transformer Neural Network Decoder for Surface Code based on AlphaQubit</h3>
-                                    </div>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-pytorch-plain colored"></i>
-                                        <i class="devicon-docker-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|PyTorch:framework|NetworkX:library|Pandas:library|NumPy:library|matplotlib:library|Jupyter Notebooks:tool">
-                                <div class="tile-banner" style="--bg-image: url('image/population_flow.svg'); --bg-size: auto 45%;"></div>
-                                <div class="tile-content">
-                                    <h3>Predicting Population Flows based on Exchange Rates with Amazon's Chronos</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-pytorch-plain colored"></i>
-                                        <i class="devicon-jupyter-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div> -->
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|Go:language|Svelte:framework|scikit-learn:framework|Pandas:library|NumPy:library|matplotlib:library|NetworkX:library">
-                                <div class="tile-banner" style="--bg-image: url('image/enhanced_map_2030.png'); --bg-size: auto 160%; --bg-position: center 40%"></div>
-                                <div class="tile-content">
-                                    <h3>Gentrification Prediction in the DMV using Open Source Data and Machine Learning</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-go-plain colored"></i>
-                                        <i class="devicon-svelte-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|HuggingFace:framework|Transformers:framework|Pandas:library|matplotlib:library|Docker:tool">
-                                <div class="tile-banner" style="--bg-image: url('image/sarcasm_detection.svg'); --bg-size: auto 65%;"></div>
-                                <div class="tile-content">
-                                    <h3>Detecting Sarcasm in Text with Encoders and LLMs</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-pandas-plain colored"></i>
-                                        <i class="devicon-docker-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-tile" data-description="As a lifelong gamer, it is sometimes quite hard to break out of the niche that you have formed for yourself. <br><br> 
-                            For action-shooter genre lovers, it would generally be difficult to find a game that is about farming. For city-builder gamers, it would be hard to find a 
-                            competitive racing game. It is hard to know what you're looking for!<br><br> SteamRec is a Game Recommender that finds games for users on the game marketplace Steam 
-                            based on a users query. Simply type in the qualities of the game you're looking for, and it all recommend games that fit the description and link you directly to the Steam Store page!<br><br> 
-                            This project recently migrated to AWS services (S3, AWS, CloudFront) and is <a href='https://d3r2mfh8ni55gf.cloudfront.net/' target='_blank' rel='noopener noreferrer'>available online, right now!</a><br><br>
-                            The project is split into three distinct parts: The LLM, the database + backend, and the frontend. <br><br> First, the user enters their query and sends it off to the LLM. Currently, the project uses the Groq API with 
-                            the openai/gpt-oss-20b model. The model receives a structured input that includes the users query, and is then forced to respond with JSON answers of names and tags that games might have.<br> 
-                            Secondly, that response gets turned over to the backend and converted into a SQL query that is checked against the MongoDB Atlas cluster database on the backend to ensure the LLM did not 
-                            hallucinate at response. If the response is there and is returned, then the game has been found!<br> Thirdly, once the game is returned from the SQL query, its information is passed to the 
-                            frontend and formatted as a card that users can click on and be taken directly to the Steam Store page of that game!" 
-                            
-                            data-tags="Python:language|HTML:language|CSS:language|React:framework|MongoDB:tool"
-                            data-github="https://github.com/PrismaticFlame/steamrec">
-                                <div class="tile-banner" style="--bg-image: url('image/steamrec.svg'); --bg-size: auto 45%;"></div>
-                                <div class="tile-content">
-                                    <h3>SteamRec: Recommending Steam Games Based On User Queries with Natural Language</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-react-plain colored"></i>
-                                        <i class="devicon-mongodb-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|scikit-learn:framework|Pandas:library|NumPy:library|matplotlib:library|Jupyter Notebooks:tool">
-                                <div class="tile-banner" style="--bg-image: url('image/accident-icon.svg'); --bg-size: auto 40%"></div>
-                                <div class="tile-content">
-                                    <h3>Predicting Car Crash Severity Using Open Source Data and Machine Learning</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-pandas-plain colored"></i>
-                                        <i class="devicon-jupyter-plain colored"></i>
-                                    </div>
-                                </div>
+                    <div class="explorer__scroll">
+                        <div class="explorer__table">
+                            <div class="cols explorer__header">
+                                <div>Name</div><div>Type</div><div>Stack</div><div>Links</div>
                             </div>
 
-                            <!-- <div class="project-tile" data-description="Placeholder description" data-tags="Python:language|PyTorch:framework">
-                                <div class="tile-banner tile-banner--centered">
-                                    <i class="devicon-pytorch-original colored"></i>
-                                </div>
-                                <div class="tile-content">
-                                    <h3>Contributing to PyTorch Tutorials Open Source</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-python-plain colored"></i>
-                                        <i class="devicon-pytorch-plain colored"></i>
-                                    </div>
-                                </div>
-                            </div> -->
+                            <!-- FOLDERS GO HERE -->
 
-                            <div class="project-tile" data-description="Placeholder description" 
-                            data-tags="Rust:language|CSS:language|HTML:language|JavaScript:language"
-                            data-github="https://github.com/PrismaticFlame/storygraph-desktopapp">
-                                <div class="tile-banner" style="--bg-image: url('image/Logo_for_The_StoryGraph_dark.png'); --bg-size: auto 65%;"></div>
-                                <div class="tile-content">
-                                    <h3>The StoryGraph Desktop App</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-rust-plain colored"></i>
-                                        <i class="devicon-html5-plain colored"></i>
-                                        <i class="devicon-css3-plain colored"></i>
+                            <!-- LIVE -->
+                            <details class="folder" open>
+                                <summary class="folder__summary">
+                                    <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                                    <span class="folder__name">apps/</span>
+                                    <span class="folder__count">4 items </span>
+                                </summary>
+                                 <!-- SteamRec -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/steamrec.svg" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">SteamRec <span class="badge badge--live">Live</span></div>
+                                            <p class="row__blurb">Natural-language Steam game recommender; LLM picks checked against MongoDB.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Web app</div>
+                                    <div class="row__stack">React, FastAPI, MongoDB, S3, EC2, CloudFront, OIDC</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/steamrec" target="_blank">Code &#8599;</a>
+                                        <a class="pill" href="https://d3r2mfh8ni55gf.cloudfront.net/" target="_blank">Site &#8599;</a>
                                     </div>
                                 </div>
-                            </div>
 
-                            <!-- <div class="project-tile" data-description="Placeholder description" data-tags="HTML:language|CSS:language|JavaScript:language|React:framework|FullCalendar:library|CodeMirror:library|Vite:tool">
-                                <div class="tile-banner" style="--bg-image: url('image/ohm.svg'); --bg-size: auto 65%;"></div>
-                                <div class="tile-content">
-                                    <h3>Local-first Productivity App (Ohm)</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-javascript-plain colored"></i>
-                                        <i class="devicon-react-plain colored"></i>
-                                        <i class="devicon-vite-plain colored"></i>
+                                 <!-- Resumay -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/resumay-logo.svg" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">Resumay <span class="badge badge--live">Live</span></div>
+                                            <p class="row__blurb">Job Application Tracker Desktop App</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Desktop app</div>
+                                    <div class="row__stack">Rust, Svelte, TypeScript, SQLite</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/resumay" target="_blank">Code &#8599;</a>
                                     </div>
                                 </div>
-                            </div> -->
 
-                            <div class="project-tile" data-description="Digital remote for Samsung Smart TV's!" 
-                            data-tags="Rust:language|CSS:language|TypeScript:language|HTML:language"
-                            data-github="https://prismaticflame.github.io/Samsung-Remote/">
-                                <div class="tile-banner" style="--bg-image: url('image/Samsung_Orig_Wordmark_BLACK_RGB.png'); --bg-size: auto 15%;"></div>
-                                <div class="tile-content">
-                                    <h3>Samsung Digital Remote</h3>
-                                    <div class="tile-icons">
-                                        <i class="devicon-rust-plain colored"></i>
-                                        <i class="devicon-html5-plain colored"></i>
-                                        <i class="devicon-typescript-plain colored"></i>
+                                <!-- The StoryGraph Desktop App -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/Logo_for_The_StoryGraph_dark.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">The StoryGraph Desktop App <span class="badge badge--live">Live</span></div>
+                                            <p class="row__blurb">Native desktop client for The StoryGraph.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Desktop App</div>
+                                    <div class="row__stack">Rust, HTML, JavaScript</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/storygraph-desktopapp" target="_blank">Code &#8599;</a>
+                                        <a class="pill" href="https://prismaticflame.github.io/storygraph-desktopapp/" target="_blank">Site &#8599;</a>
                                     </div>
                                 </div>
-                            </div>
+
+                                <!-- Samsung Digital Remote -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/Samsung_Orig_Wordmark_BLACK_RGB.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">Samsung Digital Remote <span class="badge badge--live">Live</span></div>
+                                            <p class="row__blurb">Samsung Smart TV Digital Remote Desktop App</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Desktop app</div>
+                                    <div class="row__stack">Rust, Typescript</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/Samsung-Remote" target="_blank" >Code &#8599;</a>
+                                        <a class="pill" href="https://prismaticflame.github.io/Samsung-Remote/">Site &#8599;</a>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <!-- MACHINE LEARNING -->
+                            <details class="folder" open>
+                                <summary class="folder__summary">
+                                    <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                                    <span class="folder__name">machine-learning/</span>
+                                    <span class="folder__count">4 items</span>
+                                </summary>
+
+                                <!-- QEC Decoder -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/alphaqubit_qubit-_1920_x_1080.width-1300.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">QEC Transformer Decoder</div>
+                                            <p class="row__blurb">Surface-code decoder based on AlphaQubit, with Northrop Grumman engineers.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Research</div>
+                                    <div class="row__stack">PyTorch (DDP), Stim, Python, HDF5, SLURM</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/qec_decoder_transformer" target="_blank">Code &#8599;</a>
+                                    </div>
+                                </div>
+
+                                <!-- Sarcasm Detection -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/sarcasm_detection.svg" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">Sarcasm Detection</div>
+                                            <p class="row__blurb">Five fine-tuned encoder transformers to detect sarcasm in conversation.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">NLP</div>
+                                    <div class="row__stack">Transformers, PyTorch, HuggingFace</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/SarcasmDection" target="_blank">Code &#8599;</a>
+                                    </div>
+                                </div>
+
+                                <!-- DMV Gentrification -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/enhanced_map_2030.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">DMV Gentrification Prediction</div>
+                                            <p class="row__blurb">Five-year housing-change forecast for the DC region.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">ML + web</div>
+                                    <div class="row__stack">XGBoost, Go, Svelte, TypeScript</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/yazeed1s/gews" target="_blank">Code &#8599;</a>
+                                    </div>
+                                </div>
+
+                                <!-- Car Crash Severity Prediction -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/accident-icon.svg" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">Car Crash Severity Prediction</div>
+                                            <p class="row__blurb">Predicting car crash severity from open traffic data.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">ML</div>
+                                    <div class="row__stack">scikit-learn, Pandas, matplotlib</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/Machine_Learning_Term_Project_25" target="_blank">Code &#8599;</a>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="folder" open>
+                                <summary class="folder__summary">
+                                    <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                                    <span class="folder__name">systems/</span>
+                                    <span class="folder__count">2 items</span>
+                                </summary>
+
+                                <!-- LLM Inference Engine -->
+                                <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/vLLM.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">LLM Inference Engine <span class="badge badge--wip">In-Progress</span></div>
+                                            <p class="row__blurb">An LLM inference engine built from the ground up.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Systems</div>
+                                    <div class="row__stack">C++, Python, CUDA, Redis, RedPanda</div>
+                                    <div class="row__links">
+                                        <a class="pill" href="https://github.com/PrismaticFlame/inference_streaming_engine" target="_blank">Code &#8599;</a>
+                                    </div>
+                                </div>
+
+                                <!-- Home Server -->
+                                 <div class="cols row">
+                                    <div class="row__name">
+                                        <div class="thumb"><img src="image/incus-logo.png" alt=""></div>
+                                        <div class="row__text">
+                                            <div class="row__title">Home Server</div>
+                                            <p class="row__blurb">Home server built with a Incus-Docker nesting scheme.</p>
+                                        </div>
+                                    </div>
+                                    <div class="row__type">Systems</div>
+                                    <div class="row__stack">Incus, Docker, Linux, CloudFlare</div>
+                                    <div class="row__links">
+                                        <a class="pill">Private</a>
+                                    </div>
+                                 </div>
+                            </details>
+
+                            <details class="folder" open>
+                                <summary class="folder__summary">
+                                    <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                                    <span class="folder__name">open-source/</span>
+                                    <span class="folder__count">0 items <span class="badge badge--wip">In-Progress</span></span>
+                                </summary>
+                            </details>
                         </div>
                     </div>
-                    <button class="carousel-btn" id="carousel-next">&#8250;</button>
                 </div>
-            </section>
-
-            <section id="hobbies">
-                <h2 class="hobbies">Hobbies</h2>
-                <p>Hobbies: <!-- Just gotta make this a real list -->
-                    - Reading
-                    - Writing
-                    - Trombone
-                    - Video Editing
-                    - Video Games
-                    - Rock Climbing
-                    - Traveling
-                </p>
-            </section>
-        </main>
-
-        <div id="modal-overlay" class="hidden">
-            <div id="modal">
-                <div id="modal-header">
-                    <h2 id="modal-title"></h2>
-                    <button id="modal-close" class="page-button">Close</button>
-                </div>
-                <div id="modal-image"></div>
-                <div id="modal-tags"></div>
-                <p id="modal-description"></p>
-                <a id="modal-github" href="#" target="_blank" class="page-button">GitHub</a>
             </div>
-        </div>
-        <script src="script.js"></script>
+        </section>
     </body>
 </html>
