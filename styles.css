@@ -120,4 +120,14 @@ font: 600 15px Inter, sans-serif; cursor: pointer;}
     .explorer__header, .row__type, .row__stack, .row__blurb, .thumb { display: none; }
     .row { grid-template-columns: minmax(0, 1fr) auto; padding-left: 34px; }
     .row__links { flex-wrap: nowrap; }
+
+    .contact__btn { display: none; }
+    .contact { height: auto; }
+    .contact__panel {
+        max-width: none; opacity: 1; visibility: visible; transition: none;
+        height: auto; flex-wrap: wrap; white-space: normal;
+        padding: 12px 14px; border-color: var(--line);
+    }
+    .contact__email { flex-basis: 100%; }
+    .contact__panel button, .contact__panel a { flex: 1; justify-content: center; }
 }
